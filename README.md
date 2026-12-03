@@ -45,6 +45,7 @@
 - [DBeaver](https://github.com/dbeaver/dbeaver) – Universal database client with SQLite support.
 - [TablePlus](https://tableplus.com/) – Commercial, polished DB client with SQLite compatibility.
 - [DataGrip](https://www.jetbrains.com/datagrip/) – JetBrains IDE for SQL and databases, supports SQLite.
+- [KivaroTools SQLite & DuckDB Studio](https://kivarotools.com/developer/sqlite-viewer) – Free browser-local SQLite 3 & DuckDB viewer, inline editor, SVG ERD/ORM compiler, and freelist forensic studio.
 
 ## Command-Line Tools
 
