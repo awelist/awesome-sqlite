@@ -49,6 +49,7 @@
 ## Command-Line Tools
 
 - [LiteCLI](https://github.com/dbcli/litecli) – Enhanced CLI for SQLite with autocompletion and syntax highlighting.
+- [oxid](https://github.com/ops0-ai/oxid) – Infrastructure as code CLI that stores Terraform-compatible state in SQLite and lets you query it with SQL.
 - [sqlean CLI Tools](https://github.com/nalgeon/sqlean) – Collection of useful SQLite extensions packaged as commands.
 - [sqlite-utils](https://github.com/simonw/sqlite-utils) – Python-based utilities for manipulating SQLite databases.
 
