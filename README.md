@@ -75,6 +75,9 @@
 ### Java / Kotlin
 - [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) – SQLite JDBC driver.
 
+### .NET
+- [OneLite](https://recursiveai.org/onelite/) — Embedded SQL database written in C# that reads and writes SQLite files, with no native library.
+
 ## Full-Text Search & Search Extensions
 
 - [FTS4 / FTS5 (Official)](https://sqlite.org/fts5.html) – True full-text search extensions.
