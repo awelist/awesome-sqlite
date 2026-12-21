@@ -58,6 +58,7 @@
 - [sqlite3 (Standard Library)](https://docs.python.org/3/library/sqlite3.html) – Built-in SQLite interface.
 - [apsw](https://github.com/rogerbinns/apsw) – Thin wrapper directly exposing SQLite’s C API.
 - [Dataset](https://github.com/pudo/dataset) – Simplified database access layer.
+- [KairnsDB](https://github.com/shaginhekvs/kairnsdb) – Python library that routes supported analytical queries on SQLite databases to Arrow-backed DuckDB or DataFusion.
 
 ### JavaScript / Node.js
 - [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) – Fast, synchronous SQLite for Node.
