@@ -49,6 +49,7 @@
 ## Command-Line Tools
 
 - [LiteCLI](https://github.com/dbcli/litecli) – Enhanced CLI for SQLite with autocompletion and syntax highlighting.
+- [RowVista](https://github.com/kkm6744/rowvista) – Stores successive CSV or TSV snapshots in a local SQLite database and traces changes by row key.
 - [sqlean CLI Tools](https://github.com/nalgeon/sqlean) – Collection of useful SQLite extensions packaged as commands.
 - [sqlite-utils](https://github.com/simonw/sqlite-utils) – Python-based utilities for manipulating SQLite databases.
 
