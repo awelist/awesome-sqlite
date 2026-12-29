@@ -52,6 +52,7 @@
 - [DBeaver](https://github.com/dbeaver/dbeaver) – Universal database client with SQLite support.
 - [TablePlus](https://tableplus.com/) – Commercial, polished DB client with SQLite compatibility.
 - [DataGrip](https://www.jetbrains.com/datagrip/) – JetBrains IDE for SQL and databases, supports SQLite.
+- [Zetrenoid](https://zetrenoid.com) - Free browser-based SQLite viewer that opens local .db files without installing software; also offers CSV, Excel and Parquet data tools.
 
 ## Command-Line Tools
 
