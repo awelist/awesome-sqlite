@@ -53,6 +53,7 @@
 - [TablePlus](https://tableplus.com/) – Commercial, polished DB client with SQLite compatibility.
 - [DataGrip](https://www.jetbrains.com/datagrip/) – JetBrains IDE for SQL and databases, supports SQLite.
 - [Toolardo SQLite Database Studio](https://toolardo.com/database/sqlite-database-studio) – Browser-based SQLite viewer and editor with SQL queries, schema visualization, row editing, and export to SQLite, SQL, CSV, and JSON files.
+- [Mothlight](https://github.com/k1yr5/mothlight) – Single-file, zero-dependency Node.js server inspector with a read-only local web UI for browsing SQLite databases alongside live logs, listening ports, and processes.
 
 ## Command-Line Tools
 
